@@ -14,7 +14,7 @@ public class Film {
         return title;
     }
 
-    public void setTitle(String title) {
+    public final void setTitle(String title) {
         if (title != null) {
             this.title = title;
         }
@@ -24,7 +24,7 @@ public class Film {
         return durationMinutes;
     }
 
-    public void setDurationMinutes(int durationMinutes) {
+    public final void setDurationMinutes(int durationMinutes) {
         if (durationMinutes > 0) {
             this.durationMinutes = durationMinutes;
         }
